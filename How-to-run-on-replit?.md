@@ -37,5 +37,5 @@ Value: Last string of webhook url
 Value: Last string of webhook url
 
 `DISCORD_ID`
-Value: Your Discord Bot token | https://discord.dev
+Value: Your Discord Bot ID | https://discord.dev
 
